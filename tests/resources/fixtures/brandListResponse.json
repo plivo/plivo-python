@@ -12,6 +12,8 @@
             "authorized_contact": {},
             "brand_alias": "John Doe",
             "brand_id": "BPL3KN9",
+            "authplus_status": "COMPLETED",
+            "business_contact_email": "jane.doe@example.com",
             "brand_type": "STARTER",
             "ein_issuing_country": "US",
             "registration_status": "COMPLETED"

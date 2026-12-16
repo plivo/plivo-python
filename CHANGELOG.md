@@ -1,4 +1,10 @@
 # Change Log
+## [4.64.0](https://github.com/plivo/plivo-python/tree/v4.64.0) (2026-12-16)
+**Feature - Auth+ for 10DLC brands**
+- Added `brand.trigger_authplus(brand_id, business_contact_email=None)` to start Auth+ for a brand, and `brand.resend_authplus(brand_id)` to resend the PIN email
+- `brand.get()` and `brand.list()` responses now include `authplus_status` and `business_contact_email`
+- Added optional `authplus_status` filter to `brand.list()`
+
 ## [4.63.1](https://github.com/plivo/plivo-python/tree/v4.63.1) (2026-11-19)
 **Bug Fix - V3 signature validation for audio stream WebSocket URLs**
 - `validate_v3_signature` now accepts `ws://` and `wss://` URLs, so the V3 signature Plivo sends on audio stream WebSocket connections can be validated by passing the full stream URL.
