@@ -22,6 +22,8 @@
         "entity_type": "INDIVIDUAL",
         "profile_uuid": "6e9a16c7-27ae-44b4-8b1f-e6b9b007426b",
         "registration_status": "COMPLETED",
+        "authplus_status": "COMPLETED",
+        "business_contact_email": "jane.doe@example.com",
         "vertical": "ENERGY"
     }
 }
