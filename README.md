@@ -514,7 +514,7 @@ print(response)
 ```
 
 ### More examples
-Refer to the [Plivo API Reference](https://www.plivo.com/docs/messaging/api/overview/) for more examples. Also refer to the [guide to setting up dev environment](https://www.plivo.com/docs/messaging/quickstart/python-flask/) on [Plivo Developers Portal](https://www.plivo.com/docs/) to setup a Flask server & use it to test out your integration in under 5 minutes. to get started with Plivo.
+See the [Messaging API Reference](https://www.plivo.com/docs/messaging/api/overview) for more examples. The [Messaging API quickstart](https://www.plivo.com/docs/messaging/quickstart/quickstart) shows how to send and receive messages, including setting up a Flask server. For voice and other APIs, see the [Plivo documentation](https://www.plivo.com/docs/home).
 
 ## Reporting issues
 Report any feedback or problems with this version by [opening an issue on Github](https://github.com/plivo/plivo-python/issues).
